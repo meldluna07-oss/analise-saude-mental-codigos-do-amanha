@@ -1,0 +1,13 @@
+data/
+data.code-workspace
+
+# Ambiente Virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints
+.venv/
